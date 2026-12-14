@@ -276,10 +276,8 @@ button,input{font:inherit;color:inherit}
 .foot-list li{padding:0}
 .footer-end{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;margin-top:40px;padding-block:14px;border-top:1px solid rgba(255,255,255,.12);font-size:.9375rem}
 .footer-end .fine{color:#AFBDD4}
-.credit{margin-left:auto}
-.credit a{display:inline-flex;align-items:center;gap:10px;padding-block:12px;text-decoration:none;color:inherit}
-.credit a span{text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}
-.credit a:hover span{text-decoration-color:currentColor}
+.credit{ display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin-left:auto}
+.credit a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 12px; }
 .credit img{display:block;height:21px;width:auto}
 
 /* ---------- bottom action bar ---------- */
@@ -352,3 +350,5 @@ button,input{font:inherit;color:inherit}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .steam{display:none}
 }
+
+.credit a:hover img, .credit a:focus-visible img { opacity: .85; }
