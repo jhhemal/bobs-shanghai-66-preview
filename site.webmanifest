@@ -1,0 +1,25 @@
+{
+  "name": "Bob's Shanghai 66",
+  "short_name": "Shanghai 66",
+  "start_url": "/bobs-shanghai-66-preview/",
+  "display": "browser",
+  "background_color": "#F3F5F8",
+  "theme_color": "#16305A",
+  "icons": [
+    {
+      "src": "/bobs-shanghai-66-preview/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/bobs-shanghai-66-preview/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/bobs-shanghai-66-preview/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
